@@ -154,7 +154,7 @@ def step_shortcuts() -> None:
                 desktop = Path(os.path.expandvars(winreg.QueryValueEx(k, "Desktop")[0]))
         except Exception:
             pass
-        if desktop.exists():
+        if desktop.exists() and not os.environ.get("DIKTIERTOOL_KEIN_DESKTOP"):  # für Testinstallationen
             shortcuts.create_shortcut(desktop / "Diktiertool.lnk")
         say("Verknüpfungen angelegt (Desktop und Projektordner).", "Shortcuts created (desktop and project folder).")
     elif IS_MAC:

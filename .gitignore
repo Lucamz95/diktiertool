@@ -1,0 +1,15 @@
+# lokale Umgebung, Modelle und persoenliche Daten - nie ins Repository
+.venv/
+models/
+cache/
+logs/
+einstellungen.yaml
+einstellungen.tmp
+*.lnk
+__pycache__/
+*.pyc
+assets/*.ico
+assets/*.icns
+assets/*.wav
+tests/*.wav
+.DS_Store

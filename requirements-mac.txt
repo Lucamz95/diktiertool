@@ -1,0 +1,14 @@
+# Python-Pakete für macOS (installiert von Setup-Mac.command)
+numpy>=2.0
+sounddevice>=0.5
+PyYAML>=6.0
+requests>=2.31
+pillow>=10.0
+pystray>=0.19.5
+pyobjc-framework-Cocoa>=10.0
+pyobjc-framework-Quartz>=10.0
+pyobjc-framework-ApplicationServices>=10.0
+huggingface_hub>=0.24
+# Spracherkennung: MLX auf Apple Silicon, faster-whisper auf Intel-Macs
+mlx-whisper>=0.4; platform_machine == "arm64"
+faster-whisper>=1.1; platform_machine != "arm64"

@@ -1,0 +1,14 @@
+# Python-Pakete für Windows (installiert von Setup-Windows.bat)
+numpy>=2.0
+sounddevice>=0.5
+PyYAML>=6.0
+requests>=2.31
+pillow>=10.0
+pystray>=0.19.5
+pynput>=1.7.7
+pywin32>=306
+huggingface_hub>=0.24
+# Spracherkennung: OpenVINO (Intel-Grafik oder CPU) ...
+openvino-genai>=2025.0
+# ... und faster-whisper für NVIDIA-Grafikkarten
+faster-whisper>=1.1
